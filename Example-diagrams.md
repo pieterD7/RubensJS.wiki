@@ -1,1 +1,1 @@
-![Double pie diagram](https://iconware.nl/pie_double.jpg)
+![](https://iconware.nl/pie_double.jpg)
